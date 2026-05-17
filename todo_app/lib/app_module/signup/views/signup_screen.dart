@@ -9,9 +9,9 @@ class SignupScreen extends GetView<SignupScreenController> {
     // TODO: implement build
     return Scaffold(
       appBar: AppBar(
-        title: Text("Signup Screen"),
+        title: Text("Signup Screen", style: TextStyle(color: Colors.black)),
         centerTitle: true,
-        backgroundColor: Colors.green[100],
+        backgroundColor: Colors.blueGrey,
       ),
       body: ListView(
         children: [
@@ -79,7 +79,7 @@ class SignupScreen extends GetView<SignupScreenController> {
                       ),
                     ),
                     style: ElevatedButton.styleFrom(
-                      backgroundColor: Colors.green[200],
+                      backgroundColor: Colors.blueGrey,
                       foregroundColor: Colors.black,
                       elevation: 2.5,
                       minimumSize: Size(290, 40),

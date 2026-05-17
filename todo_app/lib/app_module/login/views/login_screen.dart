@@ -13,7 +13,7 @@ class LoginScreen extends GetView<LoginScreenController> {
           style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
         ),
         centerTitle: true,
-        backgroundColor: Colors.green[100],
+        backgroundColor: Colors.blueGrey,
       ),
       body: ListView(
         children: [
@@ -77,7 +77,7 @@ class LoginScreen extends GetView<LoginScreenController> {
                       ),
                     ),
                     style: ElevatedButton.styleFrom(
-                      backgroundColor: Colors.green[200],
+                      backgroundColor: Colors.blueGrey,
                       foregroundColor: Colors.black,
                       elevation: 2.5,
                       minimumSize: Size(290, 40),

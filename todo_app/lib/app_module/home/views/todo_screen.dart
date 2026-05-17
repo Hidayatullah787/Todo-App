@@ -15,7 +15,7 @@ class TodoScreen extends GetView<TodoScreenController> {
         ),
         centerTitle: true,
       ),
-      backgroundColor: Colors.white,
+      backgroundColor: Colors.blueGrey[200],
       body: Padding(
         padding: const EdgeInsets.all(20.0),
         child: Column(
@@ -35,7 +35,7 @@ class TodoScreen extends GetView<TodoScreenController> {
                 style: TextStyle(
                   fontSize: 24,
                   fontWeight: FontWeight.bold,
-                  color: Colors.white,
+                  color: Colors.black,
                 ),
               ),
             ),
@@ -69,6 +69,7 @@ class TodoScreen extends GetView<TodoScreenController> {
                     child: Icon(Icons.add),
                     style: ElevatedButton.styleFrom(
                       backgroundColor: Colors.blueGrey,
+                      foregroundColor: Colors.black,
                       elevation: 3,
                       shape: RoundedRectangleBorder(
                         borderRadius: BorderRadiusGeometry.circular(10),
